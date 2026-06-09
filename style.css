@@ -1,0 +1,53 @@
+body{
+    background-color: rgb(232, 182, 255);
+}
+
+*{
+        margin: 0;
+        padding: 0;
+}
+
+a:visited{
+    color: rgb(0, 0, 0);
+}
+*{
+    text-align: center;
+    text-decoration: underline;
+    
+    
+}
+img{
+    align-items: center;
+}
+
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, }
+
+    .button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 3cm;
+    flex-wrap: wrap;
+    position: fixed;
+    top: 0;
+    width: 50%;
+    z-index: 100;
+    background: rgba(0,0,0,0.8);
+}
+
+.glow-button {
+    padding: 15px 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: rgb(255,255,255);
+    background: rgb(108, 0, 133);
+    border: 2px solid rgba(167, 100, 255, 0.648);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow:
+        0 0 10px rgba(135, 50, 255, 0.422),
+        0 0 20px rgba(175, 100, 255, 0.667);
+}
+
